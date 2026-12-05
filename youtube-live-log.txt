@@ -1,0 +1,251 @@
+==================================================
+ THỐNG KÊ CHUNG:
+ - Tổng số kênh đã quét: 22
+ - Số kênh đang phát Live: 13
+ - Tổng số luồng Live thu thập được: 50
+==================================================
+
+==================================================
+ BÁO CÁO QUÉT LUỒNG LIVE YOUTUBE - 2026-12-05 08:53:41
+==================================================
+
+✅ Kênh: @ALLTHEKPOP (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: [🔴LIVE] K-POP 24/7 Live Stream
+   👉 Tiêu đề M3U (đã làm sạch): K-POP
+   🔗 Link: https://www.youtube.com/watch?v=bI2nrOdgwZ8
+
+💤 Kênh: @thekpop
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @kbsworldtv (Có 2 luồng đang Live)
+   👉 Tiêu đề gốc: Vibing with K-POP | KBS WORLD TV
+   👉 Tiêu đề M3U (đã làm sạch): Vibing with K-POP KBS WORLD TV
+   🔗 Link: https://www.youtube.com/watch?v=-rleEnGt__s
+
+   👉 Tiêu đề gốc: KBS KOREA On-Air
+   👉 Tiêu đề M3U (đã làm sạch): KBS KOREA On-Air
+   🔗 Link: https://www.youtube.com/watch?v=OxQQsIvJTTU
+
+💤 Kênh: @avexofficial
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @WorshipSong6767 (Có 3 luồng đang Live)
+   👉 Tiêu đề gốc: Top Christian Christmas Worship Songs 2027 ✝️ Peaceful Carols, Hymns & Praise Music for Prayer
+   👉 Tiêu đề M3U (đã làm sạch): Top Christian Christmas Worship Songs 2027 ✝️ Peaceful Carols Hymns & Praise Music for Prayer
+   🔗 Link: https://www.youtube.com/watch?v=hjPJ-XqV8vw
+
+   👉 Tiêu đề gốc: Christmas Choir Music 2027 🎄 Best Christian Christmas Songs | 1 Hour of Traditional Christmas Carols
+   👉 Tiêu đề M3U (đã làm sạch): Christmas Choir Music 2027 🎄 Best Christian Christmas Songs 1 Hour of Traditional Christmas Carols
+   🔗 Link: https://www.youtube.com/watch?v=z5TQRBsUQ0Y
+
+   👉 Tiêu đề gốc: Best Morning Worship Songs 2026 ✝️ Hillsong Praise And Worship with Lyrics| Peaceful Christian Music
+   👉 Tiêu đề M3U (đã làm sạch): Best Morning Worship Songs 2026 ✝️ Hillsong Praise And Worship with Lyrics Peaceful Christian Music
+   🔗 Link: https://www.youtube.com/watch?v=ZH_FKEoA2U8
+
+✅ Kênh: @TheGoodLiferadio (Có 4 luồng đang Live)
+   👉 Tiêu đề gốc: Deep House Radio • 24/7 Live Radio | Relaxing, Chill Deep House, Summer Mix 2025, Gym, Workout Music
+   👉 Tiêu đề M3U (đã làm sạch): Deep House Radio • Radio Relaxing Chill Deep House Summer Mix 2025 Gym Workout Music
+   🔗 Link: https://www.youtube.com/watch?v=IkmLXvBfVv0
+
+   👉 Tiêu đề gốc: Chill Out Music Mix • 24/7 Live Radio | Relaxing Deep House 2025, Chillout Lounge, Tropical House
+   👉 Tiêu đề M3U (đã làm sạch): Chill Out Music Mix • Radio Relaxing Deep House 2025 Chillout Lounge Tropical House
+   🔗 Link: https://www.youtube.com/watch?v=m52ynxt1mOo
+
+   👉 Tiêu đề gốc: Chillout Lounge - Calm & Relaxing Background Music | Study, Work, Sleep, Meditation, Chill
+   👉 Tiêu đề M3U (đã làm sạch): Chillout Lounge - Calm & Relaxing Background Music Study Work Sleep Meditation Chill
+   🔗 Link: https://www.youtube.com/watch?v=9UMxZofMNbA
+
+   👉 Tiêu đề gốc: The Good Life Radio • 24/7 Live Radio | Best Relax House, Chillout, Study, Running, Gym, Happy Music
+   👉 Tiêu đề M3U (đã làm sạch): The Good Life Radio • Radio Best Relax House Chillout Study Running Gym Happy Music
+   🔗 Link: https://www.youtube.com/watch?v=36YnV9STBqc
+
+✅ Kênh: @PositiveVibesMusic68 (Có 4 luồng đang Live)
+   👉 Tiêu đề gốc: Good Vibes Only 2026 ☀️ 24/7 Live Stream 🎧 Relax, Chill, Tropical & Happy Music
+   👉 Tiêu đề M3U (đã làm sạch): Good Vibes Only 2026 ☀️ 🎧 Relax Chill Tropical & Happy Music
+   🔗 Link: https://www.youtube.com/watch?v=eQE5n25iz6I
+
+   👉 Tiêu đề gốc: Autumn Vibes • 24/7 Live Radio | Best Relax House, Chillout, Study, Running, Gym, Happy Music
+   👉 Tiêu đề M3U (đã làm sạch): Autumn Vibes • Radio Best Relax House Chillout Study Running Gym Happy Music
+   🔗 Link: https://www.youtube.com/watch?v=wSLB4LQRSIo
+
+   👉 Tiêu đề gốc: Tropical House Radio • 24/7 Live Radio | Best Relax House, Chill & Feel Good Vibes
+   👉 Tiêu đề M3U (đã làm sạch): Tropical House Radio • Radio Best Relax House Chill & Feel Good Vibes
+   🔗 Link: https://www.youtube.com/watch?v=GW6n84ZX4JA
+
+   👉 Tiêu đề gốc: The Good Life Radio • 24/7 Live Radio | Best Relax House, Chillout, Study, Running, Gym, Happy Music
+   👉 Tiêu đề M3U (đã làm sạch): The Good Life Radio • Radio Best Relax House Chillout Study Running Gym Happy Music
+   🔗 Link: https://www.youtube.com/watch?v=h9kamZXC0Vc
+
+✅ Kênh: @liveradiomix (Có 6 luồng đang Live)
+   👉 Tiêu đề gốc: Radio 2000s Hits [ 24/7 Live ] Early 2000s Pop Hits | 2000s Playlist ● Best of 2000s Songs
+   👉 Tiêu đề M3U (đã làm sạch): Radio 2000s Hits Early 2000s Pop Hits 2000s Playlist ● Best of 2000s Songs
+   🔗 Link: https://www.youtube.com/watch?v=0C4kZlNrhbI
+
+   👉 Tiêu đề gốc: Radio 90s Mix [ 24/7 Live Radio ] 90s Hits | Best of 90s Pop Music ● All Out 90s Songs
+   👉 Tiêu đề M3U (đã làm sạch): Radio 90s Mix Radio 90s Hits Best of 90s Pop Music ● All Out 90s Songs
+   🔗 Link: https://www.youtube.com/watch?v=Ukyd5pBfJjM
+
+   👉 Tiêu đề gốc: Radio 70s 80s Mix [ 24/7 Live ] Listen 70s Music Hits with Best of 80s Songs ● Oldies Songs
+   👉 Tiêu đề M3U (đã làm sạch): Radio 70s 80s Mix Listen 70s Music Hits with Best of 80s Songs ● Oldies Songs
+   🔗 Link: https://www.youtube.com/watch?v=WnCfvAMM9eY
+
+   👉 Tiêu đề gốc: Best Radio 1 POP Hits [ 24/7 Live ] Best of POP 2026 Songs | 2026 Pop Playlist | Hits Music
+   👉 Tiêu đề M3U (đã làm sạch): Best Radio 1 POP Hits Best of POP 2026 Songs 2026 Pop Playlist Hits Music
+   🔗 Link: https://www.youtube.com/watch?v=b-bK2Vn3D38
+
+   👉 Tiêu đề gốc: Radio POP Mix 2026 [ 24/7 Live ] Best POP Hits Radio | English Popular Songs - Pop Playlist 2026
+   👉 Tiêu đề M3U (đã làm sạch): Radio POP Mix 2026 Best POP Hits Radio English Popular Songs - Pop Playlist 2026
+   🔗 Link: https://www.youtube.com/watch?v=x-JC7sJJUW8
+
+   👉 Tiêu đề gốc: Dance Radio Mix [ 24/7 Live ] Best of Dance 2026 Songs | 2026 Pop Playlist | Hit Music
+   👉 Tiêu đề M3U (đã làm sạch): Dance Radio Mix Best of Dance 2026 Songs 2026 Pop Playlist Hit Music
+   🔗 Link: https://www.youtube.com/watch?v=hXyRD5vbKpo
+
+✅ Kênh: @vintagejazzno1 (Có 5 luồng đang Live)
+   👉 Tiêu đề gốc: Vintage Retro Jazz – Classic 1940’s Jazz Playlist
+   👉 Tiêu đề M3U (đã làm sạch): Vintage Retro Jazz – Classic 1940’s Jazz Playlist
+   🔗 Link: https://www.youtube.com/watch?v=Ri-7AQ1l1Io
+
+   👉 Tiêu đề gốc: 1940's Retro Jazz – Lighthearted Classics to Lift Your Mood
+   👉 Tiêu đề M3U (đã làm sạch): 1940's Retro Jazz – Lighthearted Classics to Lift Your Mood
+   🔗 Link: https://www.youtube.com/watch?v=mQ_IHtYueCM
+
+   👉 Tiêu đề gốc: Vintage Jazz Party – Timeless Music from the Roaring 1930s
+   👉 Tiêu đề M3U (đã làm sạch): Vintage Jazz Party – Timeless Music from the Roaring 1930s
+   🔗 Link: https://www.youtube.com/watch?v=wNwAA7Frf_I
+
+   👉 Tiêu đề gốc: Vintage Jazz Classics – Retro Jazz Hits & Timeless Classics
+   👉 Tiêu đề M3U (đã làm sạch): Vintage Jazz Classics – Retro Jazz Hits & Timeless Classics
+   🔗 Link: https://www.youtube.com/watch?v=AYGEiSm29LM
+
+   👉 Tiêu đề gốc: Vintage Jazz Classics – Smooth Jazz Music from the 1920s -1950s | Oldies Jazz Hits
+   👉 Tiêu đề M3U (đã làm sạch): Vintage Jazz Classics – Smooth Jazz Music from the 1920s -1950s Oldies Jazz Hits
+   🔗 Link: https://www.youtube.com/watch?v=XO9HzREz3lc
+
+✅ Kênh: @BESStudio (Có 10 luồng đang Live)
+   👉 Tiêu đề gốc: Rabun Jauh, Berakhir di Aku 💖 Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026
+   👉 Tiêu đề M3U (đã làm sạch): Rabun Jauh Berakhir di Aku 💖 Lagu Santai Viral Tiktok 2026 — Lagu Pop Indonesia Terbaru 2026
+   🔗 Link: https://www.youtube.com/watch?v=P7xsrkNJm7E
+
+   👉 Tiêu đề gốc: Pop Viral Indonesia Terbaru 2026 | Lagu Santai Viral Tiktok 2026 💖Lagu Top Hits Indonesia 2026
+   👉 Tiêu đề M3U (đã làm sạch): Pop Viral Indonesia Terbaru 2026 Lagu Santai Viral Tiktok 2026 💖Lagu Top Hits Indonesia 2026
+   🔗 Link: https://www.youtube.com/watch?v=2gOBjfaFq3U
+
+   👉 Tiêu đề gốc: Lagu 2026 Hits Viral Tiktok Terbaru 2026 🥰 Lagu Pop Viral Tiktok 2026 💖 Lagu Top Indonesia 2026 🎧
+   👉 Tiêu đề M3U (đã làm sạch): Lagu 2026 Hits Viral Tiktok Terbaru 2026 🥰 Lagu Pop Viral Tiktok 2026 💖 Lagu Top Indonesia 2026 🎧
+   🔗 Link: https://www.youtube.com/watch?v=DzW14gqUjkY
+
+   👉 Tiêu đề gốc: Lagu Viral  Tiktok 2026 Cover Akustik Santai 🎧 Enak Didengar Saat Kerja atau Belajar 🎶 Top Hits Indo
+   👉 Tiêu đề M3U (đã làm sạch): Lagu Viral Tiktok 2026 Cover Akustik Santai 🎧 Enak Didengar Saat Kerja atau Belajar 🎶 Top Hits Indo
+   🔗 Link: https://www.youtube.com/watch?v=2vsSrx2taRw
+
+   👉 Tiêu đề gốc: Lagu Tiktok Indonesia Terbaru 2026 💖 Lagu Santai Viral Tiktok 2026 | Lagu Top Hits Indonesia 2026
+   👉 Tiêu đề M3U (đã làm sạch): Lagu Tiktok Indonesia Terbaru 2026 💖 Lagu Santai Viral Tiktok 2026 Lagu Top Hits Indonesia 2026
+   🔗 Link: https://www.youtube.com/watch?v=w1QPMvY3rp0
+
+   👉 Tiêu đề gốc: Lagu Indonesia Terbaru & Paling Hit 2026 Lagu Pop Santai Terpopuler 2026 — Top Indonesia Song 2026
+   👉 Tiêu đề M3U (đã làm sạch): Lagu Indonesia Terbaru & Paling Hit 2026 Lagu Pop Santai Terpopuler 2026 — Top Indonesia Song 2026
+   🔗 Link: https://www.youtube.com/watch?v=2KVOw3gDP48
+
+   👉 Tiêu đề gốc: Lagu Hits Viral Tiktok Terbaru 2026 💖Lagu Pop Viral 2026 | Lagu Top Indonesia 2026 Enak didengar 🎧
+   👉 Tiêu đề M3U (đã làm sạch): Lagu Hits Viral Tiktok Terbaru 2026 💖Lagu Pop Viral 2026 Lagu Top Indonesia 2026 Enak didengar 🎧
+   🔗 Link: https://www.youtube.com/watch?v=gSIS7thZ87I
+
+   👉 Tiêu đề gốc: Top Hits Indonesia 2026 🎶 Lagu Pop Indonesia Terbaru 🎧 Lagu Santai Viral Tiktok 2026 💖
+   👉 Tiêu đề M3U (đã làm sạch): Top Hits Indonesia 2026 🎶 Lagu Pop Indonesia Terbaru 🎧 Lagu Santai Viral Tiktok 2026 💖
+   🔗 Link: https://www.youtube.com/watch?v=HWj1FwivQW8
+
+   👉 Tiêu đề gốc: Lagu Pop Indonesia Terbaru 🎧 Lagu Santai Viral Tiktok 2026 💖 Top Hits Indonesia 2026
+   👉 Tiêu đề M3U (đã làm sạch): Lagu Pop Indonesia Terbaru 🎧 Lagu Santai Viral Tiktok 2026 💖 Top Hits Indonesia 2026
+   🔗 Link: https://www.youtube.com/watch?v=7XJVV45fwc8
+
+   👉 Tiêu đề gốc: ♪ Playlist terbaik Top Songs Spotify Indonesia - Lagu Hits Terbaru 2025 Mahalini Lyodra Sal Priadi
+   👉 Tiêu đề M3U (đã làm sạch): ♪ Playlist terbaik Top Songs Spotify Indonesia - Lagu Hits Terbaru 2025 Mahalini Lyodra Sal Priadi
+   🔗 Link: https://www.youtube.com/watch?v=HCEqojdt4sw
+
+💤 Kênh: @thuynga
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @cafemusicbgmchannel (Có 7 luồng đang Live)
+   👉 Tiêu đề gốc: Cafe Music LIVE | SATURDAY COFFEE ☕ Cozy Winter Jazz for a Slow Coffee Break
+   👉 Tiêu đề M3U (đã làm sạch): Cafe Music SATURDAY COFFEE ☕ Cozy Winter Jazz for a Slow Coffee Break
+   🔗 Link: https://www.youtube.com/watch?v=cAKtF8aOA6M
+
+   👉 Tiêu đề gốc: Cafe Music LIVE | FRIDAY COFFEE ☕ Christmas Cafe Ambience with Jazz on a Winter Day
+   👉 Tiêu đề M3U (đã làm sạch): Cafe Music FRIDAY COFFEE ☕ Christmas Cafe Ambience with Jazz on a Winter Day
+   🔗 Link: https://www.youtube.com/watch?v=lurzuAHvwmw
+
+   👉 Tiêu đề gốc: Christmas Jazz Classics 🎄 Cozy Music for Work, Study & Relaxing (24/7) | Cafe Music LIVE
+   👉 Tiêu đề M3U (đã làm sạch): Christmas Jazz Classics 🎄 Cozy Music for Work Study & Relaxing Cafe Music
+   🔗 Link: https://www.youtube.com/watch?v=xKKigpwugFI
+
+   👉 Tiêu đề gốc: TOKYO Cafe: Beautiful Relaxing Jazz Piano Music for Stress Relief - Night Coffee Shop Ambience
+   👉 Tiêu đề M3U (đã làm sạch): TOKYO Cafe: Beautiful Relaxing Jazz Piano Music for Stress Relief - Night Coffee Shop Ambience
+   🔗 Link: https://www.youtube.com/watch?v=6uddGul0oAc
+
+   👉 Tiêu đề gốc: Living Coffee: Smooth Jazz Radio - Relaxing Jazz & Sweet Bossa Nova for Calm at Home
+   👉 Tiêu đề M3U (đã làm sạch): Living Coffee: Smooth Jazz Radio - Relaxing Jazz & Sweet Bossa Nova for Calm at Home
+   🔗 Link: https://www.youtube.com/watch?v=SORD03t7nlo
+
+   👉 Tiêu đề gốc: Relaxing Jazz Piano Radio - Slow Jazz Music - 24/7 Live Stream - Music For Work & Study
+   👉 Tiêu đề M3U (đã làm sạch): Relaxing Jazz Piano Radio - Slow Jazz Music - - Music For Work & Study
+   🔗 Link: https://www.youtube.com/watch?v=Dx5qFachd3A
+
+   👉 Tiêu đề gốc: Rainy Jazz: Relaxing Jazz & Bossa Nova Music Radio - 24/7 Chill Out Piano & Guitar Music
+   👉 Tiêu đề M3U (đã làm sạch): Rainy Jazz: Relaxing Jazz & Bossa Nova Music Radio - Chill Out Piano & Guitar Music
+   🔗 Link: https://www.youtube.com/watch?v=DSGyEsJ17cI
+
+❌ Kênh: @Harmonymelodies-x4r
+   - Trạng thái: Không tìm thấy ytInitialData.
+
+✅ Kênh: @QuanNhacCafe (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: Nhạc cà phê Rumba không lời: Guitar thư giãn cho mọi khoảnh khắc
+   👉 Tiêu đề M3U (đã làm sạch): Nhạc cà phê Rumba không lời: Guitar thư giãn cho mọi khoảnh khắc
+   🔗 Link: https://www.youtube.com/watch?v=2woXVGWKajM
+
+💤 Kênh: @finDmusic
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @chanpeacefulpiano7493 (Có 5 luồng đang Live)
+   👉 Tiêu đề gốc: 🔴 Relaxing Spa Music || Meditation, Sleep Music, Healing, Stress Relief, Yoga, Zen, Sleep, Waterfall
+   👉 Tiêu đề M3U (đã làm sạch): Relaxing Spa Music Meditation Sleep Music Healing Stress Relief Yoga Zen Sleep Waterfall
+   🔗 Link: https://www.youtube.com/watch?v=CLukc6JG4UE
+
+   👉 Tiêu đề gốc: 🔴Relaxing Music 24/7, Calm Music, Yoga, Relaxing Sleep Meditation, Spa, Study Music, Nature Sounds
+   👉 Tiêu đề M3U (đã làm sạch): Relaxing Music Calm Music Yoga Relaxing Sleep Meditation Spa Study Music Nature Sounds
+   🔗 Link: https://www.youtube.com/watch?v=w17wS-pUZi0
+
+   👉 Tiêu đề gốc: 🔴 Relaxing Music 24/7 - Nature Soul,  Healing Music, Meditation Music, Spa Music, Sleep, Study Music
+   👉 Tiêu đề M3U (đã làm sạch): Relaxing Music - Nature Soul Healing Music Meditation Music Spa Music Sleep Study Music
+   🔗 Link: https://www.youtube.com/watch?v=brpKzdr7n88
+
+   👉 Tiêu đề gốc: 🔴 Relaxing Music 24/7 - Nature Soul,  Healing Music, Meditation Music, Spa Music, Sleep, Study Music
+   👉 Tiêu đề M3U (đã làm sạch): Relaxing Music - Nature Soul Healing Music Meditation Music Spa Music Sleep Study Music
+   🔗 Link: https://www.youtube.com/watch?v=4x37lR1CNOw
+
+   👉 Tiêu đề gốc: 🔴 Spa Music 24/7, Stress Relief Music, Relaxation Music, Massage Music, Sleep Music, Waterfall
+   👉 Tiêu đề M3U (đã làm sạch): Spa Music Stress Relief Music Relaxation Music Massage Music Sleep Music Waterfall
+   🔗 Link: https://www.youtube.com/watch?v=DnoTqKe04Rc
+
+💤 Kênh: @198xballad
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+❌ Kênh: @BOLEROnhenhang88
+   - Trạng thái: Không tìm thấy ytInitialData.
+
+💤 Kênh: @thuyanhne
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+💤 Kênh: @BoleroTheHeTiepNoi-mj9jv
+   - Trạng thái: Không có luồng Live nào đang phát.
+
+✅ Kênh: @thienquangofficial7377 (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: 100 TÌNH KHÚC BOLERO HAY NHẤT KHÔNG QUẢNG CÁO - CA NHẠC BOLERO TRỮ TÌNH MỚI NHẤT 2025
+   👉 Tiêu đề M3U (đã làm sạch): 100 TÌNH KHÚC BOLERO HAY NHẤT KHÔNG QUẢNG CÁO - CA NHẠC BOLERO TRỮ TÌNH MỚI NHẤT 2025
+   🔗 Link: https://www.youtube.com/watch?v=vXTwl4YyY5A
+
+✅ Kênh: @CaPheMuzik (Có 1 luồng đang Live)
+   👉 Tiêu đề gốc: Nhạc Không Lời Buổi Sáng Trôi Đi Phiền Não | Hòa Tấu Rumba Guitar Cafe Buổi Sáng, Nhạc Phòng Trà
+   👉 Tiêu đề M3U (đã làm sạch): Nhạc Không Lời Buổi Sáng Trôi Đi Phiền Não Hòa Tấu Rumba Guitar Cafe Buổi Sáng Nhạc Phòng Trà
+   🔗 Link: https://www.youtube.com/watch?v=t4e7wy7Niaw
+
